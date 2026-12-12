@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Game Developer Portfolio | ICT & Interactive Technology</title>
+
+<meta name="description"
+      content="Explore my game development and web development portfolio, featuring PacMan 2.0, SFMS, programming skills and projects.">
+
+<meta name="theme-color" content="#0f172a">
+
+<!-- Social Media Preview -->
+<meta property="og:type" content="website">
+
+<meta property="og:title"
+      content="Game Developer Portfolio">
+
+<meta property="og:description"
+      content="Explore my programming skills, game development projects and web applications.">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap"
+          rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="icon"
+      type="image/svg+xml"
+      href="favicon.svg">
+</head>
+
+<body>
+
+    
+<header>
+
+    <h2>My Portfolio</h2>
+
+    <!-- Hamburger Menu Button -->
+    <button id="menuToggle"
+            class="menu-toggle"
+            aria-label="Open navigation menu"
+            aria-expanded="false">
+        ☰
+    </button>
+
+    <!-- Navigation Menu -->
+    <div class="header-menu" id="headerMenu">
+
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+        <!-- Theme Button -->
+        <button id="themeToggle">
+            Light Mode
+        </button>
+
+    </div>
+
+</header>
+
+
+    <main>
+
+        <section id="home" class="reveal">
+            <h1>Hello, I'm a Game Developer</h1>
+            <p>Welcome to my personal portfolio website.</p>
+           <a href="#projects" class="hero-button">
+            Explore My Projects
+           </a>
+        </section>
+
+
+      
+<!-- About Me Section -->
+<section id="about" class="reveal">
+
+    <h2>About Me</h2>
+
+    <div class="about-container">
+
+        <!-- Profile Card -->
+        <div class="about-card">
+
+         <img src="images/profile.webp"
+         alt="My Profile Picture"
+         class="profile-photo"
+         loading="lazy"
+         decoding="async">
+
+            <h3>Aspiring Game Developer</h3>
+
+            <p>ICT Student | Interactive Technology</p>
+
+            <div class="about-tags">
+                <span>Programming</span>
+                <span>Game Development</span>
+                <span>Web Design</span>
+            </div>
+
+        </div>
+
+        <!-- Personal Introduction -->
+        <div class="about-content">
+
+            <h3>Hello, Welcome to My Portfolio!</h3>
+
+            <p>
+                I am currently pursuing a Diploma in
+                Information and Communication Technology
+                with a specialism in Interactive Technology.
+            </p>
+
+            <p>
+                I am interested in game development,
+                programming, and web development.
+                I enjoy learning new technologies and
+                creating interactive applications.
+            </p>
+
+            <p>
+                Through my academic projects, I have gained
+                practical experience in C++, Python,
+                JavaScript, and web application development.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- Skills Section -->
+<section id="skills" class="reveal">
+
+    <h2>My Skills</h2>
+
+    <p class="section-description">
+        Technologies and tools I have worked with.
+    </p>
+
+<div class="skill-container">
+
+    <div class="skill-card">
+
+        <h3>Programming Languages</h3>
+
+        <div class="skill-list">
+            <span>C++</span>
+            <span>Python</span>
+            <span>JavaScript</span>
+        </div>
+
+    </div>
+
+    <div class="skill-card">
+
+        <h3>Web Technologies</h3>
+
+        <div class="skill-list">
+            <span>HTML</span>
+            <span>CSS</span>
+            <span>Flask</span>
+        </div>
+
+    </div>
+
+    <div class="skill-card">
+
+        <h3>Development Tools & Engines</h3>
+
+        <div class="skill-list">
+            <span>Visual Studio</span>
+            <span>VS Code</span>
+            <span>Unity</span>
+        </div>
+
+    </div>
+
+</div>
+
+</section>
+
+
+       
+<!-- Projects Section -->
+<section id="projects" class="reveal">
+
+    <h2>My Projects</h2>
+
+    <p class="section-description">
+        Here are some of my development projects.
+    </p>
+
+
+<!-- Project Filter Buttons -->
+<div class="project-filters">
+
+    <button class="filter-button active"
+            type="button"
+            data-filter="all"
+            aria-pressed="true">
+        All
+    </button>
+
+    <button class="filter-button"
+            type="button"
+            data-filter="game"
+            aria-pressed="false">
+        Game Development
+    </button>
+
+    <button class="filter-button"
+            type="button"
+            data-filter="web"
+            aria-pressed="false">
+        Web Development
+    </button>
+
+</div>
+
+
+    <div class="project-container">
+
+        <!-- Project 1: PacMan 2.0 -->
+        <div class="project-card" data-category="game">
+
+            
+<!-- PacMan 2.0 Project Image -->
+   <img src="images/pacman.webp"
+    alt="Gameplay screenshot of PacMan 2.0"
+    loading="lazy"
+    decoding="async">
+
+
+            <div class="project-content">
+
+                <h3>PacMan 2.0</h3>
+
+                <p>
+                    A text-based game developed using C++.
+                    It includes enemy AI, BFS pathfinding,
+                    and various data structures.
+                </p>
+
+                <span class="project-tech">
+                    C++ | Data Structures | Visual Studio
+                </span>
+
+                <a href="https://tonghaoxiang.itch.io/pacman-20"
+                   class="project-button"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    View Project
+                </a>
+
+            </div>
+
+        </div>
+
+        <!-- Project 2: SFMS -->
+        <div class="project-card" data-category="web">
+
+            
+        <!-- SFMS Project Image -->
+        <img
+        src="images/sfms.webp"
+        alt="Screenshot of the SFMS web management system"
+        loading="lazy"
+        decoding="async">
+
+
+            <div class="project-content">
+
+                <h3>SFMS</h3>
+
+                <p>
+                    A web-based management system developed
+                    using Python and Flask. It provides
+                    management features through a web interface.
+                </p>
+
+                <span class="project-tech">
+                    Python | Flask | SQL
+                </span>
+
+                <a href="https://sfms-tonghaoxiang.onrender.com"
+                   class="project-button"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    View Project
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+       
+<section id="contact" class="reveal">
+
+    <h2>Contact Me</h2>
+
+    
+    <form id="contactForm" novalidate>
+
+       <label for="name">Name</label>
+
+       <input
+        type="text"
+        id="name"
+        placeholder="Enter your name"
+        minlength="2"
+        maxlength="50"
+        required
+    >
+
+       <label for="email">Email</label>
+
+       <input
+        type="email"
+        id="email"
+        placeholder="Enter your email"
+        required
+    >
+
+       <label for="message">Message</label>
+
+       <textarea
+        id="message"
+        placeholder="Write your message"
+        minlength="10"
+        maxlength="500"
+        required
+    >  </textarea>
+
+       <button type="submit">
+        Send Message
+       </button>
+
+       <p id="formMessage" role="status" aria-live="polite"></p>
+
+   </form>
+
+
+</section>
+
+
+    </main>
+
+    <footer>
+        <p>Copyright © 2026 My Portfolio</p>
+    </footer>
+
+
+<!-- Back to Top Button -->
+<button id="backToTop"
+        class="back-to-top"
+        type="button"
+        aria-label="Back to top">
+
+    ↑
+
+</button>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
